@@ -1,0 +1,11 @@
+{
+  "version": "1.8.1",
+  "notes": "- 更换应用标识，移除编译路径中的个人信息。首次启动时复制并校验旧版数据库，保留原目录。\n- 升级后请在设置中重新复制 MCP 配置，使外部工具使用新数据目录。",
+  "pub_date": "2026-12-29T05:42:51+00:00",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUHBrOXBJYzZoYzVYZXBlKzZmTm9BLzZkODZ0cUFmMllheWFURFI0TUR3N3h5R0xYKzFJTVRDTFRQOWJyQ3RIa1dHY2JtdnVDQStpNU9tdHFRdVMwTVVWQVhuVmRwRWcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTIyOTY5CWZpbGU65paH5qGI55+l6K+G5bqTXzEuOC4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjguMQowQy9xS0JLbklsM2lPSzRvYTdTVXFQU0wzaTNxQ3Y2L0FTMkh5SllWTmJDVkpIRlZYczEvUmJ5N2lBd2FteS9xemFsTDdRK1RuODgwV1VwVm5GKzRBUT09Cg==",
+      "url": "https://github.com/adolfsu/CopyVault/releases/download/v1.8.1/CopyVault-v1.8.1-windows-x64-setup.exe"
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "文案知识库",
+  "version": "1.8.1",
+  "identifier": "app.copyvault.desktop",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://localhost:1420",
+    "beforeBuildCommand": "npm run build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "文案知识库 V1.8.1",
+        "width": 1180,
+        "height": 800,
+        "minWidth": 820,
+        "minHeight": 620
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src ipc: http://ipc.localhost"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": [
+      "nsis"
+    ],
+    "resources": {
+      "resources/market-library-core.exe": "market-library-core.exe",
+      "../../skills/market-claims-import/SKILL.md": "skills/market-claims-import/SKILL.md"
+    },
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ]
+  },
+  "plugins": {
+    "updater": {
+      "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IDczQTFDRTIxNjk0RkE2Q0YKUldUUHBrOXBJYzZoYzk5d1dvQ0ZhTXc1Nm1mRERZU3ZxZU1kV3JDeXRIMzE0MG1VcjJmbktBSE0K",
+      "endpoints": [
+        "https://cnb.cool/adolfsu/CopyVault/-/git/raw/main/updates/latest.json",
+        "https://github.com/adolfsu/CopyVault/releases/latest/download/latest.json",
+        "https://raw.githubusercontent.com/adolfsu/CopyVault/main/updates/latest.json"
+      ],
+      "windows": {
+        "installMode": "passive"
+      }
+    }
+  }
+}
